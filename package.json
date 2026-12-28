@@ -1,0 +1,17 @@
+{
+  "name": "mopmatcher.com",
+  "version": "1.0.0",
+  "description": "A cleaning-service directory for finding local cleaners",
+  "private": true,
+  "scripts": {
+    "build": "gridsome build",
+    "develop": "gridsome develop",
+    "explore": "gridsome explore"
+  },
+  "dependencies": {
+    "@vercel/speed-insights": "^2.1.1",
+    "gridsome": "^0.7.23",
+    "sharp": "^0.33.5",
+    "vue": "^2.7.14"
+  }
+}
